@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@font-face {
+    font-family: "Roboto";
+    src: url("/public/fonts/Roboto_regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Roboto";
+    src: url("/public/fonts/Roboto_medium.ttf") format("truetype");
+    font-weight: 500;
+    font-style: normal;
+}
+
+@theme {
+    --text-xs: var(--text-xs);
+    --text-sm: var(--text-sm);
+    --text-md: var(--text-md);
+    --text-base: var(--text-base);
+    --text-lg: var(--text-lg);
+
+    --color-textPrimary: var(--color-primary);
+    --color-textSecondary: var(--color-secondary);
+    --color-textTertiary: var(--color-tertiary);
+    --color-bg-primary: var(--color-bg-primary);
+    --color-bg-secondary: var(--color-bg-secondary);
+    --color-bg-tertiary: var(--color-bg-tertiary);
+    --color-bg-accent: var(--color-bg-accent);
+
+    --font-base: var(--font-base);
+
+    --radius-sm: calc(var(--radius));
+    --radius-md: calc(var(--radius) + 13px);
+
+    --breakpoint-xl: 87rem;
+}
+
+:root {
+    --text-xs: 0.625rem; /* 10px */
+    --text-sm: 0.75rem; /* 12px */
+    --text-md: 0.875rem; /* 14px */
+    --text-base: 1rem; /* 16px */
+    --text-lg: 1.5rem; /* 24px */
+
+    --color-primary: rgba(0, 0, 0, 1);
+    --color-secondary: rgba(255, 255, 255, 1);
+    --color-tertiary: rgba(160, 174, 183, 1);
+    --color-bg-primary: rgba(233, 43, 67, 1);
+    --color-bg-secondary: rgba(18, 61, 75, 1);
+    --color-bg-tertiary: rgba(12, 53, 66, 1);
+    --color-bg-accent: rgba(242, 242, 245, 1);
+
+    --radius: 3px;
+}
+
+html,
+body {
+    height: 100%;
+    font-family: Roboto, sans-serif;
+    line-height: 100%;
+    scroll-behavior: smooth;
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+span {
+    line-height: 100%;
+}
+
+@layer utilities {
+    .bg-hero {
+        background-image: url("/public/images/background.png");
+    }
+
+    .bg-banner {
+        background-image: url("/public/images/banner.svg");
+    }
+
+    .scrollbar-hide::-webkit-scrollbar {
+        display: none; /* Chrome, Safari, Edge */
+    }
+
+    .scrollbar-hide {
+        -ms-overflow-style: none; /* IE, Edge */
+        scrollbar-width: none; /* Firefox */
+    }
+
+    .container-layout {
+        max-width: 65vw;
+        margin-inline: auto;
+    }
+
+    .container-main {
+        max-width: 59.37vw;
+        margin-inline: auto;
+    }
+}
